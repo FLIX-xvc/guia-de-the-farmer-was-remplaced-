@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>The Farmer Was Replaced – Guía Interactiva</title>
+
+<style>
+:root {
+    --bg-main:#121212;
+    --bg-section:#1c1c1c;
+    --bg-code:#0e0e0e;
+    --bg-nav:#161616;
+    --text-main:#e2e2e2;
+    --text-soft:#b8b8b8;
+    --accent-green:#7bd389;
+    --accent-orange:#f4a261;
+    --accent-blue:#5fa8d3;
+    --border-soft:#2a2a2a;
+}
+
+/* RESET */
+*{margin:0;padding:0;box-sizing:border-box}
+
+/* BODY */
+body{
+    font-family:"Segoe UI",Arial,sans-serif;
+    background:var(--bg-main);
+    color:var(--text-main);
+    line-height:1.8;
+    display:flex;
+}
+
+/* NAV */
+nav{
+    width:260px;
+    background:var(--bg-nav);
+    height:100vh;
+    position:fixed;
+    overflow-y:auto;
+    border-right:1px solid var(--border-soft);
+    padding:20px;
+}
+
+nav h2{
+    color:var(--accent-green);
+    margin-bottom:15px;
+}
+
+nav a{
+    display:block;
+    color:var(--text-soft);
+    text-decoration:none;
+    margin-bottom:10px;
+    transition:0.2s;
+}
+
+nav a:hover{
+    color:var(--accent-green);
+}
+
+/* MAIN */
+main{
+    margin-left:260px;
+    width:100%;
+    padding:30px;
+}
+
+section{
+    background:var(--bg-section);
+    border-radius:12px;
+    border:1px solid var(--border-soft);
+    padding:30px;
+    margin-bottom:30px;
+}
+
+/* HEADERS */
+h1{
+    color:var(--accent-green);
+    margin-bottom:10px;
+}
+
+h2{
+    color:var(--accent-blue);
+    border-left:5px solid var(--accent-blue);
+    padding-left:12px;
+    margin-bottom:15px;
+}
+
+h3{
+    color:var(--accent-orange);
+    margin-top:20px;
+}
+
+/* TEXT */
+p{margin-bottom:15px}
+ul,ol{margin-left:25px;margin-bottom:15px}
+li{margin-bottom:6px}
+
+/* CODE */
+pre{
+    background:var(--bg-code);
+    border:1px solid var(--border-soft);
+    border-radius:8px;
+    padding:15px;
+    overflow-x:auto;
+    margin-bottom:15px;
+}
+code{color:var(--accent-green)}
+
+/* BOXES */
+.tip{
+    background:#151515;
+    border-left:5px solid var(--accent-orange);
+    padding:15px;
+    border-radius:8px;
+    margin-bottom:20px;
+}
+
+.achievement{
+    background:#161616;
+    border-left:5px solid var(--accent-green);
+    padding:12px;
+    border-radius:8px;
+    margin-bottom:10px;
+}
+
+/* INTERACTIVE */
+.toggle{
+    cursor:pointer;
+    color:var(--accent-orange);
+}
+
+.hidden{
+    display:none;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    color:var(--text-soft);
+    font-size:0.9em;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ÍNDICE -->
+<nav>
+    <h2>📚 Índice</h2>
+    <a href="#intro">Introducción</a>
+    <a href="#inicio">Inicio Correcto</a>
+    <a href="#early">Early Game</a>
+    <a href="#mid">Mid Game</a>
+    <a href="#late">Late Game</a>
+    <a href="#mejoras">Orden de Mejoras</a>
+    <a href="#codigo">Códigos Clave</a>
+    <a href="#automatizacion">Automatización</a>
+    <a href="#polyculture">Polyculture</a>
+    <a href="#logros">Logros</a>
+    <a href="#errores">Errores Comunes</a>
+    <a href="#mentalidad">Mentalidad Programador</a>
+</nav>
+
+<main>
+
+<section id="intro">
+<h1>The Farmer Was Replaced</h1>
+<p>Guía definitiva interactiva de automatización, lógica y programación.</p>
+</section>
+
+<section id="inicio">
+<h2>🚀 Cómo empezar correctamente</h2>
+<p>
+Este juego no trata de velocidad, sino de <strong>pensar como un programador</strong>.
+</p>
+<ul>
+<li>No expandas pronto</li>
+<li>Automatiza antes de producir</li>
+<li>Elimina trabajo manual cuanto antes</li>
+</ul>
+</section>
+
+<section id="early">
+<h2>🌱 Early Game</h2>
+<p>
+Objetivo: dominar movimientos, bucles y cosecha básica.
+</p>
+<ul>
+<li>Bucles simples</li>
+<li>Recorrer el mapa completo</li>
+<li>Cosechar sin errores</li>
+</ul>
+</section>
+
+<section id="mid">
+<h2>🌾 Mid Game</h2>
+<p>
+Aquí empieza el verdadero juego.
+</p>
+<ul>
+<li>Funciones reutilizables</li>
+<li>Sensores</li>
+<li>Plantación automática</li>
+</ul>
+</section>
+
+<section id="late">
+<h2>🚜 Late Game</h2>
+<p>
+Automatización total y optimización extrema.
+</p>
+<ul>
+<li>Polyculture</li>
+<li>Múltiples drones</li>
+<li>Producción masiva</li>
+</ul>
+</section>
+
+<section id="mejoras">
+<h2>🧠 Orden óptimo de mejoras</h2>
+<ol>
+<li>Movement</li>
+<li>Harvest</li>
+<li>Loops</li>
+<li>Variables</li>
+<li>Senses</li>
+<li>Plant</li>
+<li>Expand</li>
+<li>Polyculture</li>
+</ol>
+</section>
+
+<section id="codigo">
+<h2>📜 Códigos esenciales</h2>
+
+<p class="toggle" onclick="toggle('code1')">▶ Mostrar código de recorrido</p>
+<div id="code1" class="hidden">
+<pre><code>
+while True:
+    if can_harvest():
+        harvest()
+    move(East)
+    if get_x() == get_world_size():
+        move(South)
+        move(West, get_world_size())
+</code></pre>
+</div>
+
+<p class="toggle" onclick="toggle('code2')">▶ Mostrar función reutilizable</p>
+<div id="code2" class="hidden">
+<pre><code>
+def harvest_if_possible():
+    if can_harvest():
+        harvest()
+</code></pre>
+</div>
+
+</section>
+
+<section id="automatizacion">
+<h2>⚙️ Automatización avanzada</h2>
+<ul>
+<li>Reduce movimientos</li>
+<li>Evita sensores innecesarios</li>
+<li>Piensa en eficiencia</li>
+</ul>
+</section>
+
+<section id="polyculture">
+<h2>🌾 Polyculture</h2>
+<p>
+La clave del endgame. Grandes bonus, gran complejidad.
+</p>
+<div class="tip">
+No intentes esto sin dominar funciones y sensores.
+</div>
+</section>
+
+<section id="logros">
+<h2>🏆 Logros</h2>
+<div class="achievement">Hello World – primer script</div>
+<div class="achievement">Infinite Loop – while True</div>
+<div class="achievement">Big Farm – tamaño máximo</div>
+<div class="achievement">Automation God – sin intervención</div>
+</section>
+
+<section id="errores">
+<h2>❌ Errores comunes</h2>
+<ul>
+<li>Código largo sin funciones</li>
+<li>Expandir sin automatizar</li>
+<li>No optimizar bucles</li>
+</ul>
+</section>
+
+<section id="mentalidad">
+<h2>🧠 Mentalidad de programador</h2>
+<div class="tip">
+No preguntes “¿funciona?”  
+Pregunta “¿es eficiente?”
+</div>
+</section>
+
+<footer>
+<p>Guía interactiva no oficial – 2026</p>
+</footer>
+
+</main>
+
+<script>
+function toggle(id){
+    const el = document.getElementById(id);
+    el.classList.toggle("hidden");
+}
+</script>
+
+</body>
+</html>
